@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Upgrade `pytest` from 7.x to 8.4.2 in `dev-requirements.txt` and `tox.ini`,
+  and remove the `passenv` workaround that was only needed for pytest < 8.x
+  ([#4969](https://github.com/open-telemetry/opentelemetry-python/issues/4969))
+
 - `opentelemetry-sdk`: Add `create_resource` and `create_propagator`/`configure_propagator` to declarative file configuration, enabling Resource and propagator instantiation from config files without reading env vars
   ([#4979](https://github.com/open-telemetry/opentelemetry-python/pull/4979))
 - `opentelemetry-sdk`: Map Python `CRITICAL` log level to OTel `FATAL` severity text per the specification
